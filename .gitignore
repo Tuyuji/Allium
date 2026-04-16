@@ -1,0 +1,39 @@
+# Compiled Object files
+*.o
+*.obj
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.a
+*.lib
+
+# Executables
+*.exe
+
+# DUB
+.dub
+docs.json
+__dummy.html
+docs/
+*-test-library
+
+# Code coverage
+*.lst
+
+**/.idea
+**/.vscode
+profilegc.log
+**/dub.selections.json
+
+/leek/leek
+leek/leek.so
+leek/leek.dylib
+leek/leek.dll
+leek/leek.a
+leek/leek.lib
+leek/leek-test-*
+*.pdb

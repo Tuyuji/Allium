@@ -1,0 +1,15 @@
+{
+	"authors": [
+		"Reece Hagan"
+	],
+	"copyright": "Copyright © 2026, Reece Hagan",
+	"description": "Allium Wayland compositor",
+	"license": "MPL-2.0",
+	"name": "leek",
+	"targetType": "executable",
+	"targetName": "leek",
+	"dependencies": {
+		"trinove:core": {"path": "../../Trinove"},
+		"trinove:backend-sdl": {"path": "../../Trinove"}
+	}
+}

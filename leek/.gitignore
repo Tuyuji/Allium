@@ -1,0 +1,16 @@
+.dub
+docs.json
+__dummy.html
+docs/
+/leek
+leek.so
+leek.dylib
+leek.dll
+leek.a
+leek.lib
+leek-test-*
+*.exe
+*.pdb
+*.o
+*.obj
+*.lst
